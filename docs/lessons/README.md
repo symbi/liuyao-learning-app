@@ -6,6 +6,7 @@
 
 | 课次 | 主题 | 整理稿 |
 |---|---|---|
+| 第二课 | 六亲与六神 | [lesson-02-notes-v0.1.md](lesson-02-notes-v0.1.md) |
 | 第五课 | 六亲持世、世应位置与持世案例 | [lesson-05-notes-v0.1.md](lesson-05-notes-v0.1.md) |
 | 第六课 | 动爻、伏神、纳甲与六神情境线索 | [lesson-06-notes-v0.1.md](lesson-06-notes-v0.1.md) |
 | 第七课 | 六亲动变、化进化退与日月影响 | [lesson-07-notes-v0.1.md](lesson-07-notes-v0.1.md) |
