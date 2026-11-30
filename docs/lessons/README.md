@@ -8,6 +8,7 @@
 |---|---|---|
 | 第二课 | 六亲与六神 | [lesson-02-notes-v0.1.md](lesson-02-notes-v0.1.md) |
 | 第三课 | 摇卦与列卦1 | [lesson-03-notes-v0.1.md](lesson-03-notes-v0.1.md) |
+| 第四课 | 摇卦与列卦2 | [lesson-04-notes-v0.1.md](lesson-04-notes-v0.1.md) |
 | 第五课 | 六亲持世、世应位置与持世案例 | [lesson-05-notes-v0.1.md](lesson-05-notes-v0.1.md) |
 | 第六课 | 动爻、伏神、纳甲与六神情境线索 | [lesson-06-notes-v0.1.md](lesson-06-notes-v0.1.md) |
 | 第七课 | 六亲动变、化进化退与日月影响 | [lesson-07-notes-v0.1.md](lesson-07-notes-v0.1.md) |
@@ -42,6 +43,6 @@
 
 ## 案例课的自动关联约定
 
-每一课的总结仍放在本目录，例如 `lesson-18-notes-v0.1.md`。这一课单独拆出的案例统一放在 [materials/class-cases/](../../materials/class-cases/)；原始 ASR 转录按最终确认的课次编号保存在 Private raw 仓库对应目录 `lessons/lesson-XX/`；若某课原始资料未找到或最初直接粘贴于对话，索引中会明确标记，不伪造转录文件。
+每一课的总结仍放在本目录，例如 lesson-18-notes-v0.1.md。这一课单独拆出的案例统一放在 materials/class-cases/；原始 ASR 转录按最终确认的课次编号保存在 Private raw 仓库对应目录 lessons/lesson-XX/；若某课原始资料未找到或最初直接粘贴于对话，索引中会明确标记，不伪造转录文件。
 
 后续整理或更新某一课总结时，按课次编号查找对应案例目录和原始转录，将案例摘要与链接放回该课总结中。不要要求用户手动重复粘贴案例，也不要把 ASR 中未经核实的识别结果当作老师最终结论。完整约定见[学习案例与每日卦例：课次关联方案](../data-model-and-storage.md)。
