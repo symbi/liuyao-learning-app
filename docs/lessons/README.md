@@ -7,6 +7,7 @@
 | 课次 | 主题 | 整理稿 |
 |---|---|---|
 | 第二课 | 六亲与六神 | [lesson-02-notes-v0.1.md](lesson-02-notes-v0.1.md) |
+| 第三课 | 摇卦与列卦1 | [lesson-03-notes-v0.1.md](lesson-03-notes-v0.1.md) |
 | 第五课 | 六亲持世、世应位置与持世案例 | [lesson-05-notes-v0.1.md](lesson-05-notes-v0.1.md) |
 | 第六课 | 动爻、伏神、纳甲与六神情境线索 | [lesson-06-notes-v0.1.md](lesson-06-notes-v0.1.md) |
 | 第七课 | 六亲动变、化进化退与日月影响 | [lesson-07-notes-v0.1.md](lesson-07-notes-v0.1.md) |
@@ -38,7 +39,6 @@
 - [第十八课外部参考](../references/lesson-18-external-sources.md)
 
 规则卡片位于 [docs/rules](../rules/)；每条规则均保留课次来源、状态、适用边界及实现要求。
-
 
 ## 案例课的自动关联约定
 
