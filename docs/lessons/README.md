@@ -9,7 +9,7 @@
 | 第二课 | 六亲与六神 | [lesson-02-notes-v0.1.md](lesson-02-notes-v0.1.md) |
 | 第三课 | 摇卦与列卦1 | [lesson-03-notes-v0.1.md](lesson-03-notes-v0.1.md) |
 | 第四课 | 摇卦与列卦2 | [lesson-04-notes-v0.1.md](lesson-04-notes-v0.1.md) |
-| 第五课 | 六亲持世、世应位置与持世案例 | [lesson-05-notes-v0.1.md](lesson-05-notes-v0.1.md) |
+| 第五课 | 诸爻持世、六亲持世与案例解读 | [lesson-05-notes-v0.1.md](lesson-05-notes-v0.1.md) |
 | 第六课 | 动爻、伏神、纳甲与六神情境线索 | [lesson-06-notes-v0.1.md](lesson-06-notes-v0.1.md) |
 | 第七课 | 六亲动变、化进化退与日月影响 | [lesson-07-notes-v0.1.md](lesson-07-notes-v0.1.md) |
 | 第八课 | 六神象义与断卦辅助方法 | [lesson-08-notes-v0.1.md](lesson-08-notes-v0.1.md) |
