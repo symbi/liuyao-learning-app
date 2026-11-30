@@ -15,7 +15,7 @@
 | 第八课 | 六神象义与断卦辅助方法 | [lesson-08-notes-v0.1.md](lesson-08-notes-v0.1.md) |
 | 第九课 | 用神、原神、忌神与仇神 | [lesson-09-notes-v0.1.md](lesson-09-notes-v0.1.md) |
 | 第十课 | 月建、日月作用、三合、伏神与月破 | [lesson-10-notes-v0.1.md](lesson-10-notes-v0.1.md) |
-| 第十一课 | 暗动、日辰冲与问卦规范 | [lesson-11-notes-v0.1.md](lesson-11-notes-v0.1.md) |
+| 第十一课 | 暗动、日破、验与不验及问卦规范 | [lesson-11-notes-v0.1.md](lesson-11-notes-v0.1.md) |
 | 第十二课 | 旺相休囚、动爻作用、合中带克与六冲六合 | [lesson-12-notes-v0.1.md](lesson-12-notes-v0.1.md) |
 | 第十三课 | 流年年运、世爻主轴与六亲分项 | [lesson-13-notes-v0.1.md](lesson-13-notes-v0.1.md) |
 | 第十四课 | 婚姻占问、世应世用关系与求子胎爻 | [lesson-14-notes-v0.1.md](lesson-14-notes-v0.1.md) |
