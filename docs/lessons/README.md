@@ -7,6 +7,7 @@
 
 | 课次 | 主题 | 整理稿 |
 |---|---|---|
+| 第一课（课次待确认） | 起卦与纳甲装地支（LY001 候选） | [临时来源盘点](lesson-01-source-audit.md)（Library 有课堂笔记和术语表；Raw 无对应课次目录，原始转写 / 录音待找；正式课次未确认） |
 | 第二课 | 六亲与六神 | [完整课堂理解稿 v0.2](lesson-02-notes-v0.2.md)；[先前笔记 v0.1](lesson-02-notes-v0.1.md)（依据已归档课件聊天记录；用户提到的 PDF 转换稿待定位对读） |
 | 第三课 | 摇卦与列卦1 | [完整课堂理解稿 v0.2](lesson-03-notes-v0.2.md)；[先前笔记 v0.1](lesson-03-notes-v0.1.md)（Raw 为用户 Markdown 课件；另有 Library 匹配 ASR，尚未归入 Raw） |
 | 第四课 | 摇卦与列卦2 | [完整课堂理解稿 v0.2](lesson-04-notes-v0.2.md)；[先前笔记 v0.1](lesson-04-notes-v0.1.md)（兑卦顺序、己卯旬空例题、世应算法保留待核实） |
@@ -24,8 +25,8 @@
 | 第十六课 | 求官、求职、升迁与岗位问题 | [完整课堂理解稿 v0.2](lesson-16-notes-v0.2.md)；[先前笔记 v0.1](lesson-16-notes-v0.1.md)（并列来源含用户提供的求官知识点总结） |
 | 第十七课 | 求财、项目收益、资金链与三合判断 | [完整课堂理解稿 v0.2](lesson-17-notes-v0.2.md)；[先前笔记 v0.1](lesson-17-notes-v0.1.md) |
 | 第十八课 | 求学、考试、求名、择校与选专业 | [完整课堂理解稿 v0.2](lesson-18-notes-v0.2.md)；[先前笔记 v0.1](lesson-18-notes-v0.1.md)（主题及课次顺序已由用户确认；本课目前仅有 ASR，无独立课件） |
-| 第十九课 | 综合案例分析（工作调动、求财项目、创业合伙、健康、投资、婚姻等） | [lesson-19-notes-v0.1.md](lesson-19-notes-v0.1.md)；[工作调动案例 001](../../materials/class-cases/lesson-19/case-001-analysis.md)；[店铺案例 002](../../materials/class-cases/lesson-19/case-002-analysis.md)；[女性婚姻案例 003](../../materials/class-cases/lesson-19/case-003-analysis.md) |
-| 第二十课 | 课程总结、学习方法与核心规则回顾 | [lesson-20-notes-v0.1.md](lesson-20-notes-v0.1.md) |
+| 第十九课 | 综合案例分析（工作调动、求财项目、创业合伙、健康、投资、婚姻等） | [完整课堂理解稿 v0.2](lesson-19-notes-v0.2.md)；[先前笔记 v0.1](lesson-19-notes-v0.1.md)；[工作调动案例 001](../../materials/class-cases/lesson-19/case-001-analysis.md)；[店铺案例 002](../../materials/class-cases/lesson-19/case-002-analysis.md)；[女性婚姻案例 003](../../materials/class-cases/lesson-19/case-003-analysis.md) |
+| 第二十课 | 课程总结、学习方法与核心规则回顾 | [完整课堂理解稿 v0.2](lesson-20-notes-v0.2.md)；[先前笔记 v0.1](lesson-20-notes-v0.1.md) |
 
 ## 规则总览
 
