@@ -3,7 +3,7 @@
 > **版本：** v0.2  
 > **状态：** AI 整理稿，待专业复核；不代表老师审定的普遍断卦规则。  
 > **直接课件来源：** 私有 Raw 仓库中的《六神｜课件整理+习题答案》Markdown。  
-> **课堂讲解来源：** Learning App 旧版 v0.1 记载此前在对话中粘贴过本课 ASR 转写；Raw README 也保留“对话粘贴 ASR 转录”的来源说明。但本次复核没有定位到可唯一确认的原始转写文件路径、Git blob SHA 或音频来源，因此将其作为历史对话来源说明，不能写成 Raw 中已归档的独立 ASR 文件。  
+> **课堂讲解来源：** Learning App 旧版 v0.1 记载此前在对话中粘贴过本课 ASR 转写；Raw README 也保留“对话粘贴 ASR 转录”的来源说明。但本轮核对相邻 Library 转写候选后，仍未定位到可唯一确认的第八课原始转写文件、Git blob SHA 或音频来源，因此将其作为历史对话来源说明，不能写成 Raw 中已归档的独立 ASR 文件。  
 > **与第二课的关系：** 第二课已建立六神的日干起例和基础排列；第八课进一步讨论六神象义如何依附六亲、世应和生克关系作辅助解释。
 
 ## 0. 来源、证据与版本边界
@@ -11,11 +11,11 @@
 | 来源 | 文件 / 身份 | 本文用途 | 限制 |
 |---|---|---|---|
 | 用户提供的课件 Markdown | 私有 Raw：`lessons/lesson-08/slides-content-user-md.md`；Git blob SHA：`13bdd39e1f6f6b54050f13ecd9dbf7511d790237` | 六神日干起例、象义表、逢用 / 逢忌 / 逢生 / 逢克 / 逢身等表述、课堂原则和五道练习题 | Raw README 明确它不是原始 PDF/PPT，也不是 ASR；按收到文本保留 |
-| Raw 来源说明 | `lessons/lesson-08/README.md`；Git blob SHA：`816c8d01313370e0f1076fd63c2b0b828335f6c7` | 说明除课件 MD 外，还有此前对话粘贴 ASR 的记录 | 当前 Raw 目录没有对应的 `transcript-asr-raw.txt`；README 不是转写本身 |
+| Raw 来源说明 | `lessons/lesson-08/README.md`；Git blob SHA：`816c8d01313370e0f1076fd63c2b0b828335f6c7` | 说明除课件 MD 外，还有此前对话粘贴 ASR 的记录 | 当前 Raw 目录没有对应的 `transcript-asr-raw.txt`；README 不是转写本身。相邻 Library 候选已排除：`Pasted text(5)` 开头与 Raw 第七课 ASR 对应，`Pasted text(6)` 与 Raw 第九课 ASR 对应，`Pasted text(7)` 与 Raw 第十课 ASR 对应，`Pasted text(8)` / `(9)` 与 Raw 第十一课同一转写对应；均不能改归第八课 |
 | Learning App 旧笔记 | `docs/lessons/lesson-08-notes-v0.1.md`；Git blob SHA：`b1119feb3978f729f117a1ca5ac53af527d78bca` | 保留早先根据对话粘贴转写整理的课堂线索、案例摘要和不确定事项 | 派生材料；不能替代原始 ASR，也不能由旧笔记自身证明其逐字准确 |
 | 外部参考登记 | `docs/references/lesson-08-external-sources.md`；Git blob SHA：`9ce85f0541b6afe0ef043c6584948e135a4e1be8` | 核对通行六神排法和一般象义 | 外部来源不是老师课堂原文，不可覆盖用户课件 |
 
-**当前可追溯结论：** 课件 Markdown 在 Raw 中可直接核对；旧笔记说明曾使用过对话粘贴的 ASR 转写，但该转写本身尚未找到可唯一识别的归档文件。本稿因此将“课件明确内容”和“旧笔记保留的课堂讲解摘要”分开，不声称已重新逐字校对 ASR。
+**当前可追溯结论：** 课件 Markdown 在 Raw 中可直接核对；旧笔记说明曾使用过对话粘贴的 ASR 转写，但该转写本身尚未找到可唯一识别的归档文件。本轮核对的相邻上传候选分别对应第七、九、十、十一课，其中第八 / 第九? 不，已明确能对应第九课的是 `Pasted text(6)`；没有一份候选可据此归入第八课。本稿因此将“课件明确内容”和“旧笔记保留的课堂讲解摘要”分开，不声称已重新逐字校对 ASR。
 
 ## 1. 本课核心目标：六神只能辅助，不可单独定吉凶
 
