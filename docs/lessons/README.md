@@ -8,7 +8,7 @@
 | 课次 | 主题 | 整理稿 |
 |---|---|---|
 | 第二课 | 六亲与六神 | [来源受限理解稿 v0.2](lesson-02-notes-v0.2.md)；[先前笔记 v0.1](lesson-02-notes-v0.1.md)（当前仅基于聊天辅助文字；用户此前提到的 PDF 转换稿仍待定位） |
-| 第三课 | 摇卦与列卦1 | [lesson-03-notes-v0.1.md](lesson-03-notes-v0.1.md) |
+| 第三课 | 摇卦与列卦1 | [完整理解稿 v0.2](lesson-03-notes-v0.2.md)；[先前笔记 v0.1](lesson-03-notes-v0.1.md)（依据用户提供的 Markdown 课件稿；原图未附） |
 | 第四课 | 摇卦与列卦2 | [lesson-04-notes-v0.1.md](lesson-04-notes-v0.1.md) |
 | 第五课 | 诸爻持世、六亲持世与案例解读 | [lesson-05-notes-v0.1.md](lesson-05-notes-v0.1.md) |
 | 第六课 | 诸爻发动（一爻独发）、伏神与动爻事应 | [lesson-06-notes-v0.1.md](lesson-06-notes-v0.1.md) |
