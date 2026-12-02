@@ -13,7 +13,7 @@
 | 第五课 | 诸爻持世、六亲持世与案例解读 | [完整理解稿 v0.2](lesson-05-notes-v0.2.md)；[先前笔记 v0.1](lesson-05-notes-v0.1.md)（并列依据 ASR 与用户课件整理稿） |
 | 第六课 | 诸爻发动（一爻独发）、伏神与动爻事应 | [完整理解稿 v0.2](lesson-06-notes-v0.2.md)；[先前笔记 v0.1](lesson-06-notes-v0.1.md)（并列依据 ASR 与用户课件整理稿） |
 | 第七课 | 六亲变化、化进化退、流年大运与日月之神 | [完整理解稿 v0.2](lesson-07-notes-v0.2.md)；[先前笔记 v0.1](lesson-07-notes-v0.1.md)（并列依据 ASR 与用户课件整理稿） |
-| 第八课 | 六神象义与断卦辅助方法 | [lesson-08-notes-v0.1.md](lesson-08-notes-v0.1.md) |
+| 第八课 | 六神 | [来源受限理解稿 v0.2](lesson-08-notes-v0.2.md)；[先前笔记 v0.1](lesson-08-notes-v0.1.md)（当前课件可核；对话粘贴 ASR 原文待重新定位） |
 | 第九课 | 用神、原神、忌神与仇神 | [lesson-09-notes-v0.1.md](lesson-09-notes-v0.1.md) |
 | 第十课 | 月建、日月作用、三合、伏神与月破 | [lesson-10-notes-v0.1.md](lesson-10-notes-v0.1.md) |
 | 第十一课 | 暗动、日破、验与不验及问卦规范 | [lesson-11-notes-v0.1.md](lesson-11-notes-v0.1.md) |
