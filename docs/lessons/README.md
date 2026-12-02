@@ -1,8 +1,9 @@
 # 六爻课程笔记索引
 
-本目录保存根据课程资料自行整理的摘要稿。原始录音、完整 ASR 转录和未校订材料放在私有仓库；本目录不替代老师原始讲义。
+本目录保存根据课程资料自行整理的课堂摘要与完整理解稿。原始录音、完整 ASR 转录和未校订材料放在私有仓库；本目录不替代老师原始讲义。
 
-从课程中单独整理出的课堂案例统一放在 [materials/class-cases/](../../materials/class-cases/)。课程笔记与案例记录通过课次关联：笔记保留整堂课的知识脉络，案例记录保留单个案例及老师解说。
+- [课堂课程理解与整理进度](../classroom-notes-progress.md)：记录每课材料状态、整理方法、复核状态和下一步。
+- 从课程中单独整理出的课堂案例统一放在 [materials/class-cases/](../../materials/class-cases/)。课程笔记与案例记录通过课次关联：笔记保留整堂课的知识脉络，案例记录保留单个案例及老师解说。
 
 | 课次 | 主题 | 整理稿 |
 |---|---|---|
@@ -21,8 +22,8 @@
 | 第十四课 | 婚姻占问、世应世用关系与求子胎爻 | [lesson-14-notes-v0.1.md](lesson-14-notes-v0.1.md) |
 | 第十五课 | 健康占问 | [lesson-15-notes-v0.1.md](lesson-15-notes-v0.1.md)（依据 2026-12-02 补充的四段 ASR 整理；原音待校订） |
 | 第十六课 | 求官、求职、升迁与岗位问题 | [lesson-16-notes-v0.1.md](lesson-16-notes-v0.1.md) |
-| 第十七课 | 求财、项目收益、资金链与三合判断 | [lesson-17-notes-v0.1.md](lesson-17-notes-v0.1.md) |
-| 第十八课 | 课程编号待核对（用户当前回忆为补充求财） | [lesson-18-notes-v0.1.md](lesson-18-notes-v0.1.md)（现有笔记依据的 ASR 实际为求学/考试/求名，归属待核对） |
+| 第十七课 | 求财、项目收益、资金链与三合判断 | [完整课堂理解稿 v0.2](lesson-17-notes-v0.2.md)；[先前笔记 v0.1](lesson-17-notes-v0.1.md) |
+| 第十八课 | 求学、考试、求名、择校与选专业 | [lesson-18-notes-v0.1.md](lesson-18-notes-v0.1.md)（主题及课次顺序已由用户确认，依据 Raw 目录和原始 ASR） |
 | 第十九课 | 综合案例分析（工作调动、求财项目、创业合伙、健康、投资、婚姻等） | [lesson-19-notes-v0.1.md](lesson-19-notes-v0.1.md)；[工作调动案例 001](../../materials/class-cases/lesson-19/case-001-analysis.md)；[店铺案例 002](../../materials/class-cases/lesson-19/case-002-analysis.md)；[女性婚姻案例 003](../../materials/class-cases/lesson-19/case-003-analysis.md) |
 | 第二十课 | 课程总结、学习方法与核心规则回顾 | [lesson-20-notes-v0.1.md](lesson-20-notes-v0.1.md) |
 
