@@ -13,9 +13,9 @@
 | 第四课 | 摇卦与列卦2 | [完整课堂理解稿 v0.2](lesson-04-notes-v0.2.md)；[先前笔记 v0.1](lesson-04-notes-v0.1.md)；[外部交叉核验记录](../references/lesson-04-external-cross-check.md)（兑卦传统表、己卯旬空结果和世应位置已核验；第四课原始课件 / 老师原意仍保留来源差异） |
 | 第五课 | 诸爻持世、六亲持世与案例解读 | [完整课堂理解稿 v0.2](lesson-05-notes-v0.2.md)；[先前笔记 v0.1](lesson-05-notes-v0.1.md)（并列来源为 Raw ASR 与用户课件 Markdown） |
 | 第六课 | 诸爻发动（一爻独发）、伏神与动爻事应 | [完整课堂理解稿 v0.2](lesson-06-notes-v0.2.md)；[先前笔记 v0.1](lesson-06-notes-v0.1.md)（另含用户后续补充八宫纳甲表；兑宫序列与第四课课件有差异） |
-| 第七课 | 六亲变化、化进化退、流年大运与日月之神 | [完整课堂理解稿 v0.2](lesson-07-notes-v0.2.md)；[先前笔记 v0.1](lesson-07-notes-v0.1.md)（并列来源为 Raw ASR 与用户课件 Markdown） |
+| 第七课 | 六亲变化、化进化退、流年大运与日月之神 | [完整课堂理解稿 v0.2](lesson-07-notes-v0.2.md)；[先前笔记 v0.1](lesson-07-notes-v0.1.md)；[化进化退与日月来源核验](../references/lesson-07-source-cross-check.md)（课件映射与 ASR 术语不完全吻合；日月比喻不构成完整优先级公式） |
 | 第八课 | 六神象义与断卦辅助方法 | [完整课堂理解稿 v0.2](lesson-08-notes-v0.2.md)；[先前笔记 v0.1](lesson-08-notes-v0.1.md)（Raw 为用户课件 MD；旧笔记所据对话粘贴 ASR 原文件仍待定位，已排除误归属的第七、九、十、十一课转写） |
-| 第九课 | 用神、原神、忌神与仇神 | [完整课堂理解稿 v0.2](lesson-09-notes-v0.2.md)；[先前笔记 v0.1](lesson-09-notes-v0.1.md)（并列来源为 Raw ASR 和用户课件 Markdown） |
+| 第九课 | 用神、原神、忌神与仇神 | [完整课堂理解稿 v0.2](lesson-09-notes-v0.2.md)；[先前笔记 v0.1](lesson-09-notes-v0.1.md)；[姻亲取用、伏藏与旬空来源核验](../references/lesson-09-source-cross-check.md)（只确认课件中的两项亲属示例；扩展映射与伏空并存问题待核） |
 | 第十课 | 月建、日月作用、三合、伏神与月破 | [完整课堂理解稿 v0.2](lesson-10-notes-v0.2.md)；[先前笔记 v0.1](lesson-10-notes-v0.1.md)；[月破与三合来源核验](../references/lesson-10-source-cross-check.md)（月破强口径与 ASR 案例并列；日月三合主旨可确认，成局边界待核） |
 | 第十一课 | 暗动、日辰冲、验与不验 | [完整课堂理解稿 v0.2](lesson-11-notes-v0.2.md)；[先前笔记 v0.1](lesson-11-notes-v0.1.md)；[暗动与日破来源核验](../references/lesson-11-source-cross-check.md)（ASR 用神 / 世爻语境与课件旺静 / 休囚分类存在差异，适用范围待核） |
 | 第十二课 | 旺相休囚、动爻作用、合中带克与六冲六合 | [完整课堂理解稿 v0.2](lesson-12-notes-v0.2.md)；[先前笔记 v0.1](lesson-12-notes-v0.1.md)（并列来源为 Raw ASR 与用户课件 Markdown） |
