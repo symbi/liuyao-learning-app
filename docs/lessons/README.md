@@ -6,20 +6,23 @@
 
 | 课次 | 主题 | 整理稿 |
 |---|---|---|
-| 第五课 | 六亲持世、世应位置与持世案例 | [lesson-05-notes-v0.1.md](lesson-05-notes-v0.1.md) |
-| 第六课 | 动爻、伏神、纳甲与六神情境线索 | [lesson-06-notes-v0.1.md](lesson-06-notes-v0.1.md) |
+| 第二课 | 六亲与六神 | [lesson-02-notes-v0.1.md](lesson-02-notes-v0.1.md) |
+| 第三课 | 摇卦与列卦1 | [lesson-03-notes-v0.1.md](lesson-03-notes-v0.1.md) |
+| 第四课 | 摇卦与列卦2 | [lesson-04-notes-v0.1.md](lesson-04-notes-v0.1.md) |
+| 第五课 | 诸爻持世、六亲持世与案例解读 | [lesson-05-notes-v0.1.md](lesson-05-notes-v0.1.md) |
+| 第六课 | 诸爻发动（一爻独发）、伏神与动爻事应 | [lesson-06-notes-v0.1.md](lesson-06-notes-v0.1.md) |
 | 第七课 | 六亲动变、化进化退与日月影响 | [lesson-07-notes-v0.1.md](lesson-07-notes-v0.1.md) |
 | 第八课 | 六神象义与断卦辅助方法 | [lesson-08-notes-v0.1.md](lesson-08-notes-v0.1.md) |
 | 第九课 | 用神、原神、忌神与仇神 | [lesson-09-notes-v0.1.md](lesson-09-notes-v0.1.md) |
-| 第十课 | 月建、日月作用、三合与伏神 | [lesson-10-notes-v0.1.md](lesson-10-notes-v0.1.md) |
-| 第十一课 | 暗动、日辰冲与问卦规范 | [lesson-11-notes-v0.1.md](lesson-11-notes-v0.1.md) |
+| 第十课 | 月建、日月作用、三合、伏神与月破 | [lesson-10-notes-v0.1.md](lesson-10-notes-v0.1.md) |
+| 第十一课 | 暗动、日破、验与不验及问卦规范 | [lesson-11-notes-v0.1.md](lesson-11-notes-v0.1.md) |
 | 第十二课 | 旺相休囚、动爻作用、合中带克与六冲六合 | [lesson-12-notes-v0.1.md](lesson-12-notes-v0.1.md) |
 | 第十三课 | 流年年运、世爻主轴与六亲分项 | [lesson-13-notes-v0.1.md](lesson-13-notes-v0.1.md) |
 | 第十四课 | 婚姻占问、世应世用关系与求子胎爻 | [lesson-14-notes-v0.1.md](lesson-14-notes-v0.1.md) |
-| 第十五课 | 健康占问（原始资料与课程笔记待补） | [lesson-15-notes-v0.1.md](lesson-15-notes-v0.1.md) |
+| 第十五课 | 健康占问 | [lesson-15-notes-v0.1.md](lesson-15-notes-v0.1.md)（依据 2026-12-02 补充的四段 ASR 整理；原音待校订） |
 | 第十六课 | 求官、求职、升迁与岗位问题 | [lesson-16-notes-v0.1.md](lesson-16-notes-v0.1.md) |
 | 第十七课 | 求财、项目收益、资金链与三合判断 | [lesson-17-notes-v0.1.md](lesson-17-notes-v0.1.md) |
-| 第十八课 | 求学、考试、求名与择校/选专业 | [lesson-18-notes-v0.1.md](lesson-18-notes-v0.1.md) |
+| 第十八课 | 课程编号待核对（用户当前回忆为补充求财） | [lesson-18-notes-v0.1.md](lesson-18-notes-v0.1.md)（现有笔记依据的 ASR 实际为求学/考试/求名，归属待核对） |
 | 第十九课 | 综合案例分析（工作调动、求财项目、创业合伙、健康、投资、婚姻等） | [lesson-19-notes-v0.1.md](lesson-19-notes-v0.1.md)；[工作调动案例 001](../../materials/class-cases/lesson-19/case-001-analysis.md)；[店铺案例 002](../../materials/class-cases/lesson-19/case-002-analysis.md)；[女性婚姻案例 003](../../materials/class-cases/lesson-19/case-003-analysis.md) |
 | 第二十课 | 课程总结、学习方法与核心规则回顾 | [lesson-20-notes-v0.1.md](lesson-20-notes-v0.1.md) |
 
@@ -38,9 +41,8 @@
 
 规则卡片位于 [docs/rules](../rules/)；每条规则均保留课次来源、状态、适用边界及实现要求。
 
-
 ## 案例课的自动关联约定
 
-每一课的总结仍放在本目录，例如 `lesson-18-notes-v0.1.md`。这一课单独拆出的案例统一放在 [materials/class-cases/](../../materials/class-cases/)；原始 ASR 转录按最终确认的课次编号保存在 Private raw 仓库对应目录 `lessons/lesson-XX/`；若某课原始资料未找到或最初直接粘贴于对话，索引中会明确标记，不伪造转录文件。
+每一课的总结仍放在本目录，例如 lesson-18-notes-v0.1.md。这一课单独拆出的案例统一放在 materials/class-cases/；原始 ASR 转录按最终确认的课次编号保存在 Private raw 仓库对应目录 lessons/lesson-XX/；若某课原始资料未找到或最初直接粘贴于对话，索引中会明确标记，不伪造转录文件。
 
 后续整理或更新某一课总结时，按课次编号查找对应案例目录和原始转录，将案例摘要与链接放回该课总结中。不要要求用户手动重复粘贴案例，也不要把 ASR 中未经核实的识别结果当作老师最终结论。完整约定见[学习案例与每日卦例：课次关联方案](../data-model-and-storage.md)。
