@@ -7,25 +7,26 @@
 
 | 课次 | 主题 | 整理稿 |
 |---|---|---|
-| 第二课 | 六亲与六神 | [lesson-02-notes-v0.1.md](lesson-02-notes-v0.1.md) |
-| 第三课 | 摇卦与列卦1 | [lesson-03-notes-v0.1.md](lesson-03-notes-v0.1.md) |
-| 第四课 | 摇卦与列卦2 | [lesson-04-notes-v0.1.md](lesson-04-notes-v0.1.md) |
-| 第五课 | 诸爻持世、六亲持世与案例解读 | [lesson-05-notes-v0.1.md](lesson-05-notes-v0.1.md) |
-| 第六课 | 诸爻发动（一爻独发）、伏神与动爻事应 | [lesson-06-notes-v0.1.md](lesson-06-notes-v0.1.md) |
-| 第七课 | 六亲动变、化进化退与日月影响 | [lesson-07-notes-v0.1.md](lesson-07-notes-v0.1.md) |
-| 第八课 | 六神象义与断卦辅助方法 | [lesson-08-notes-v0.1.md](lesson-08-notes-v0.1.md) |
-| 第九课 | 用神、原神、忌神与仇神 | [lesson-09-notes-v0.1.md](lesson-09-notes-v0.1.md) |
-| 第十课 | 月建、日月作用、三合、伏神与月破 | [lesson-10-notes-v0.1.md](lesson-10-notes-v0.1.md) |
-| 第十一课 | 暗动、日破、验与不验及问卦规范 | [lesson-11-notes-v0.1.md](lesson-11-notes-v0.1.md) |
-| 第十二课 | 旺相休囚、动爻作用、合中带克与六冲六合 | [lesson-12-notes-v0.1.md](lesson-12-notes-v0.1.md) |
-| 第十三课 | 流年年运、世爻主轴与六亲分项 | [lesson-13-notes-v0.1.md](lesson-13-notes-v0.1.md) |
-| 第十四课 | 婚姻占问、世应世用关系与求子胎爻 | [lesson-14-notes-v0.1.md](lesson-14-notes-v0.1.md) |
-| 第十五课 | 健康占问 | [lesson-15-notes-v0.1.md](lesson-15-notes-v0.1.md)（依据 2026-12-02 补充的四段 ASR 整理；原音待校订） |
+| 第一课（课次待确认） | 起卦与纳甲装地支（LY001 候选） | [LY001 完整候选理解稿 v0.2](ly001-notes-v0.2.md)；[来源盘点](lesson-01-source-audit.md)（Library 有高匹配度 ASR 候选，但未归档 Raw；无原音 / 画面；正式课次未确认） |
+| 第二课 | 六亲与六神 | [完整课堂理解稿 v0.2](lesson-02-notes-v0.2.md)；[先前笔记 v0.1](lesson-02-notes-v0.1.md)（依据已归档课件聊天记录；用户提到的 PDF 转换稿待定位对读） |
+| 第三课 | 摇卦与列卦1 | [完整课堂理解稿 v0.2](lesson-03-notes-v0.2.md)；[先前笔记 v0.1](lesson-03-notes-v0.1.md)（Raw 为用户 Markdown 课件；另有 Library 匹配 ASR，尚未归入 Raw） |
+| 第四课 | 摇卦与列卦2 | [完整课堂理解稿 v0.2](lesson-04-notes-v0.2.md)；[先前笔记 v0.1](lesson-04-notes-v0.1.md)；[外部交叉核验记录](../references/lesson-04-external-cross-check.md)（兑卦传统表、己卯旬空结果和世应位置已核验；第四课原始课件 / 老师原意仍保留来源差异） |
+| 第五课 | 诸爻持世、六亲持世与案例解读 | [完整课堂理解稿 v0.2](lesson-05-notes-v0.2.md)；[先前笔记 v0.1](lesson-05-notes-v0.1.md)（并列来源为 Raw ASR 与用户课件 Markdown） |
+| 第六课 | 诸爻发动（一爻独发）、伏神与动爻事应 | [完整课堂理解稿 v0.2](lesson-06-notes-v0.2.md)；[先前笔记 v0.1](lesson-06-notes-v0.1.md)（另含用户后续补充八宫纳甲表；兑宫序列与第四课课件有差异） |
+| 第七课 | 六亲变化、化进化退、流年大运与日月之神 | [完整课堂理解稿 v0.2](lesson-07-notes-v0.2.md)；[先前笔记 v0.1](lesson-07-notes-v0.1.md)（并列来源为 Raw ASR 与用户课件 Markdown） |
+| 第八课 | 六神象义与断卦辅助方法 | [完整课堂理解稿 v0.2](lesson-08-notes-v0.2.md)；[先前笔记 v0.1](lesson-08-notes-v0.1.md)（Raw 为用户课件 MD；旧笔记所据对话粘贴 ASR 原文件仍待定位，已排除误归属的第七、九、十、十一课转写） |
+| 第九课 | 用神、原神、忌神与仇神 | [完整课堂理解稿 v0.2](lesson-09-notes-v0.2.md)；[先前笔记 v0.1](lesson-09-notes-v0.1.md)（并列来源为 Raw ASR 和用户课件 Markdown） |
+| 第十课 | 月建、日月作用、三合、伏神与月破 | [完整课堂理解稿 v0.2](lesson-10-notes-v0.2.md)；[先前笔记 v0.1](lesson-10-notes-v0.1.md)（并列来源为 Raw ASR 与用户月破课件 Markdown；月破口径差异待核实） |
+| 第十一课 | 暗动、日辰冲、验与不验 | [完整课堂理解稿 v0.2](lesson-11-notes-v0.2.md)；[先前笔记 v0.1](lesson-11-notes-v0.1.md)（并列来源为去重 Raw ASR 和用户课件 Markdown；暗动 / 日破口径待确认） |
+| 第十二课 | 旺相休囚、动爻作用、合中带克与六冲六合 | [完整课堂理解稿 v0.2](lesson-12-notes-v0.2.md)；[先前笔记 v0.1](lesson-12-notes-v0.1.md)（并列来源为 Raw ASR 与用户课件 Markdown） |
+| 第十三课 | 流年大运、世爻主轴与六亲分项 | [完整课堂理解稿 v0.2](lesson-13-notes-v0.2.md)；[先前笔记 v0.1](lesson-13-notes-v0.1.md)（并列来源为 Raw ASR 与用户课件 Markdown） |
+| 第十四课 | 婚姻占问、世应世用与求子胎爻 | [完整课堂理解稿 v0.2](lesson-14-notes-v0.2.md)；[先前笔记 v0.1](lesson-14-notes-v0.1.md)（并列来源为 Raw ASR 与用户课件 Markdown；胎爻口径待核实） |
+| 第十五课 | 健康占问、世爻与相关用神 | [完整课堂理解稿 v0.2](lesson-15-notes-v0.2.md)；[先前笔记 v0.1](lesson-15-notes-v0.1.md)（只有 2026-12-02 粘贴 ASR；无独立课件；原音待校订） |
 | 第十六课 | 求官、求职、升迁与岗位问题 | [完整课堂理解稿 v0.2](lesson-16-notes-v0.2.md)；[先前笔记 v0.1](lesson-16-notes-v0.1.md)（并列来源含用户提供的求官知识点总结） |
 | 第十七课 | 求财、项目收益、资金链与三合判断 | [完整课堂理解稿 v0.2](lesson-17-notes-v0.2.md)；[先前笔记 v0.1](lesson-17-notes-v0.1.md) |
 | 第十八课 | 求学、考试、求名、择校与选专业 | [完整课堂理解稿 v0.2](lesson-18-notes-v0.2.md)；[先前笔记 v0.1](lesson-18-notes-v0.1.md)（主题及课次顺序已由用户确认；本课目前仅有 ASR，无独立课件） |
-| 第十九课 | 综合案例分析（工作调动、求财项目、创业合伙、健康、投资、婚姻等） | [lesson-19-notes-v0.1.md](lesson-19-notes-v0.1.md)；[工作调动案例 001](../../materials/class-cases/lesson-19/case-001-analysis.md)；[店铺案例 002](../../materials/class-cases/lesson-19/case-002-analysis.md)；[女性婚姻案例 003](../../materials/class-cases/lesson-19/case-003-analysis.md) |
-| 第二十课 | 课程总结、学习方法与核心规则回顾 | [lesson-20-notes-v0.1.md](lesson-20-notes-v0.1.md) |
+| 第十九课 | 综合案例分析（工作调动、求财项目、创业合伙、健康、投资、婚姻等） | [完整课堂理解稿 v0.2](lesson-19-notes-v0.2.md)；[先前笔记 v0.1](lesson-19-notes-v0.1.md)；[工作调动案例 001](../../materials/class-cases/lesson-19/case-001-analysis.md)；[店铺案例 002](../../materials/class-cases/lesson-19/case-002-analysis.md)；[女性婚姻案例 003](../../materials/class-cases/lesson-19/case-003-analysis.md) |
+| 第二十课 | 课程总结、学习方法与核心规则回顾 | [完整课堂理解稿 v0.2](lesson-20-notes-v0.2.md)；[先前笔记 v0.1](lesson-20-notes-v0.1.md) |
 
 ## 规则总览
 
