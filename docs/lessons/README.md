@@ -18,7 +18,7 @@
 | 第十课 | 月建、日月作用、三合、伏神与月破 | [完整课堂理解稿 v0.2](lesson-10-notes-v0.2.md)；[先前笔记 v0.1](lesson-10-notes-v0.1.md)（并列来源为 Raw ASR 与用户月破课件 Markdown；月破口径差异待核实） |
 | 第十一课 | 暗动、日辰冲、验与不验 | [完整课堂理解稿 v0.2](lesson-11-notes-v0.2.md)；[先前笔记 v0.1](lesson-11-notes-v0.1.md)（并列来源为去重 Raw ASR 和用户课件 Markdown；暗动 / 日破口径待确认） |
 | 第十二课 | 旺相休囚、动爻作用、合中带克与六冲六合 | [完整课堂理解稿 v0.2](lesson-12-notes-v0.2.md)；[先前笔记 v0.1](lesson-12-notes-v0.1.md)（并列来源为 Raw ASR 与用户课件 Markdown） |
-| 第十三课 | 流年年运、世爻主轴与六亲分项 | [lesson-13-notes-v0.1.md](lesson-13-notes-v0.1.md) |
+| 第十三课 | 流年大运、世爻主轴与六亲分项 | [完整课堂理解稿 v0.2](lesson-13-notes-v0.2.md)；[先前笔记 v0.1](lesson-13-notes-v0.1.md)（并列来源为 Raw ASR 与用户课件 Markdown） |
 | 第十四课 | 婚姻占问、世应世用关系与求子胎爻 | [lesson-14-notes-v0.1.md](lesson-14-notes-v0.1.md) |
 | 第十五课 | 健康占问 | [lesson-15-notes-v0.1.md](lesson-15-notes-v0.1.md)（依据 2026-12-02 补充的四段 ASR 整理；原音待校订） |
 | 第十六课 | 求官、求职、升迁与岗位问题 | [完整课堂理解稿 v0.2](lesson-16-notes-v0.2.md)；[先前笔记 v0.1](lesson-16-notes-v0.1.md)（并列来源含用户提供的求官知识点总结） |
