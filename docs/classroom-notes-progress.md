@@ -101,7 +101,7 @@
 
 - 新稿：`docs/lessons/lesson-03-notes-v0.2.md`
 - 课件来源：Raw 仓库 `lessons/lesson-03/slides-content-user-md.md`，Git blob SHA：`cd04f7c08f35dc638aca8c99e80dda696a951c62`；Raw README 说明这是用户提供的 Markdown 课件整理稿，不是原始 PDF/PPT，也不是 ASR。
-- 另发现匹配的课堂转写：Library 文件 `Pasted text(2).txt`，上传时间 2026-10-25，文件记录大小 44,625 bytes；文件引用 ID：`file_00000000184c8209986b542ee7b8b148`。开头明确讲“摇卦与列卦的第一个部分”，主题与本课吻合；但该文件尚未归入 Raw，缺少 Raw Git blob / 上传哈希及音频来源核对。
+- 另发现匹配的课堂转写候选：Library 文件 `Pasted text(2).txt`，上传时间 2026-10-25，大小 44,625 bytes；本轮对当前 Library 原文件字节计算 SHA-256：`68540eeda0f8e25178ffe6e5c445aa948d66ebb639821f0609c18168f020ad1e`。开头明确讲“摇卦与列卦的第一个部分”，主题与本课吻合；该哈希仅作为当前 Library 副本的完整性指纹，不是原音哈希。文件仍未归入 Raw，缺少 Raw Git blob 和音频来源核对。
 - 图片状态：课件提及四组铜钱示意图，但图像没有随 Raw Markdown 一起归档。
 - 已整理：三钱四种组合、阴阳与动静、六次自下而上列爻、内外卦、远程摇卦顺序、四阳卦纳甲、原卦宫纳甲标准、雷水解纳甲和震宫木装六亲。
 - ASR 补充而课件未完整展开的内容：问卦人亲自摇卦、电话 / 视频同步、防止六次次序倒置、跨时区日期口径、手掌口诀、原卦宫纳甲纠错、练习题设置可能有误等；相关词句和条件仍需核对。
