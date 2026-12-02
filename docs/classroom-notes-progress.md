@@ -154,7 +154,7 @@
 - 新稿：`docs/lessons/lesson-08-notes-v0.2.md`
 - 课件来源：Raw 仓库 `lessons/lesson-08/slides-content-user-md.md`，Git blob SHA：`13bdd39e1f6f6b54050f13ecd9dbf7511d790237`；来源为用户提供的 Markdown 整理稿，不是原始 PDF/PPT，也不是 ASR。
 - Raw 来源说明：`lessons/lesson-08/README.md`（blob SHA `816c8d01313370e0f1076fd63c2b0b828335f6c7`）称另有此前归档的对话粘贴 ASR 转录说明；但 Raw 目录没有对应独立 `transcript-asr-raw.txt`。
-- 旧笔记 `lesson-08-notes-v0.1.md`（blob SHA `b1119feb3978f729f117a1ca5ac53af527d78bca`）记载其依据此前对话中粘贴的课程转录；本轮检查 Library 相邻候选后，`Pasted text(5)` 与 Raw 第七课 ASR 开头及主题相符，`Pasted text(6)` 对应 Raw 第九课，`Pasted text(7)` 与 Raw 第十课 ASR 对应，`Pasted text(8)` / `(9)` 对应第十一课同一转写。它们均不能改归第八课。仍未找到可唯一确认的第八课 ASR 文件名、路径、Git SHA 或音频来源，因此只能将旧笔记作为历史派生摘要，不能声称已重新逐字核对。
+- 旧笔记 `lesson-08-notes-v0.1.md`（blob SHA `b1119feb3978f729f117a1ca5ac53af527d78bca`）记载其依据此前对话中粘贴的课程转录；本轮逐份比较 Library 与 Raw 原文：`Pasted text(5)` 与第七课 ASR 完全一致，`Pasted text(6)` 与第九课完全一致，`Pasted text(7)` 与第十课内容一致（仅差一个末尾换行），`Pasted text(8)` / `(9)` 均与第十一课 ASR 完全一致。它们均不能改归第八课。仍未找到可唯一确认的第八课 ASR 文件名、路径、Git SHA 或音频来源，因此只能将旧笔记作为历史派生摘要，不能声称已重新逐字核对。
 - 外部参考：`docs/references/lesson-08-external-sources.md`，只用于核对通行六神排法与一般象意，不代替老师课件。
 - 已整理：日干起六神和自下而上排列；青龙、朱雀、勾陈、螣蛇、白虎、玄武的课件象义；逢用 / 逢忌 / 逢生 / 逢克 / 逢身等条件措辞；六神与六亲、世爻、用神和生克链的关系；课件五道练习题。
 - 关键原则：六神是辅助，不单独定吉凶；青龙不必然吉、白虎不必然凶；“克身”和“生用”需明确作用目标；人格、职业和行为取象不能作为现实事实认定。
