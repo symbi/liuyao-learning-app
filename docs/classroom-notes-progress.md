@@ -302,9 +302,9 @@ Raw 仓库课程目录已确认第十六课求官、第十七课求财、第十�
 
 ## 7. 下一步顺序
 
-1. **当前审查检查点：** PR #35 已覆盖课程 2–15、19–20 的 v0.2 文档，以及 LY001 候选理解稿、来源盘点、课程索引、进度表和规则状态台账。第三课 ASR 原文已补入私有 Raw；第二课 PDF 转换 MD 和第八课历史 ASR 原件仍未找回。LY001 原始候选文件的 Library SHA-256 已登记，但没有把不完整文本提取写进 Raw。第 16–18 课已在主分支共同历史中，不属于本 PR 新增内容。第 10、11、15 课原稿已从 main 原样同步到审查分支以保证课程索引预览完整，三个文件的 Git blob SHA 与 main 完全一致；因分支共同基点早于主分支添加它们的提交，它们仍显示在 PR 比较列表中。PR 分支与 main 的历史已分叉；精确 ahead / behind 数以 GitHub 当前 PR 比较为准，最近重新读取时 GitHub 报告 mergeable=true。PR 文件视图共 21 个文件、4,923 additions、37 deletions。PR 保持 open / Draft，尚未合并。最近一次已确认成功的 Cloudflare Pages 预览为 head `7f25bed`，URL：`https://68906763.liuyao-learning-app.pages.dev`；分支预览别名：`https://classroom-lesson-02-complete.liuyao-learning-app.pages.dev`。
+1. **当前审查检查点：** PR #35 已覆盖第 2–15、19–20 课 v0.2 文档、LY001 候选理解稿、来源盘点、课程索引、进度表、规则状态台账，以及第 4、7、9、10、11、12、13、14、15 课九份独立来源交叉核验记录。第三课 ASR 原文已原样归档到私有 Raw；第二课 PDF 转换 MD 和第八课历史 ASR 原件仍未找回。LY001 原始候选文件的 Library SHA-256 已登记，但因读取提取不完整，没有把截断文本写入 Raw。第 16–18 课已在主分支共同历史中，不属于本 PR 新增内容。第 10、11、15 课原稿已从 main 原样同步到审查分支，blob SHA 与 main 一致；因共同基点较早，仍显示在 PR 比较列表中。当前 PR 比较为 114 commits ahead、3 commits behind，分支历史 diverged；GitHub 当前报告 `mergeable=false`，需单独检查并解决与 main 的同步 / 冲突后再考虑合并。PR 文件视图共 30 个文件、5,892 additions、69 deletions。PR 保持 open / Draft，未合并。最新 head `c7f80bc` 的 Cloudflare Pages 部署成功，预览：`https://f6c5cdd1.liuyao-learning-app.pages.dev`；分支预览别名：`https://classroom-lesson-02-complete.liuyao-learning-app.pages.dev`。
 2. **补齐来源链：** 找回第二课 PDF 转换稿并对读（当前 Library 日期 / 文件类型筛查仍未找到，唯一 Markdown 候选已确认是 whisper.cpp 终端日志）；补齐第三课 ASR 对应的原始 WAV/M4A 或识别引擎元数据（若仍可找回）；继续定位第八课旧笔记所据对话粘贴 ASR 原件（已排除与第七、九、十、十一课对应的相邻转写）；继续寻找 LY001 原始音频、课程画面或原始 `transcript_raw.txt` 的可验证副本，并确认它是否正式属于第一课。当前 Library 候选 SHA-256 已登记，但不能证明与笔记所引 `transcript_raw.txt` 是同一文件；不以不完整文本提取重建原文。
-3. **下一组跨课规则核验：** 第四、七、九、十、十一、十二、十三、十四、十五课已完成当前阶段的来源核验并建立独立证据记录。下一步完成全课程索引、进度表和规则台账一致性复核，确认各条来源状态、链接和未确认项互相对应；随后再把已核实的候选规则整理成独立知识卡片，但不进入 Chunk / Embedding / Importer / Neo4j 数据管线。
+3. **下一组工作：** 第四、七、九、十、十一、十二、十三、十四、十五课已完成当前阶段的来源核验并建立独立证据记录。先完成全课程索引、进度表与规则台账的一致性复核；随后单独检查 PR #35 与 main 的 `mergeable=false` 状态，解决分支同步问题后再做合并前审查。已核实的候选规则以后可整理为独立知识卡片，但当前不进入 Chunk / Embedding / Importer / Neo4j 数据管线。
 4. **合并前检查：** 再核对 PR 分支与 main 的差异、课程索引和进度文档；确认 Draft PR 的文件改动与部署状态。自动化测试尚未运行；内容整理与专业复核边界保持明确。合并仍由用户决定。
 
 完成标准不是“每课有一份 Markdown”，而是每课的来源、教学脉络、适用条件、来源差异和未确认事项都能被清楚追溯。
