@@ -19,7 +19,7 @@
 | 第十课 | 月建、日月作用、三合、伏神与月破 | [完整课堂理解稿 v0.2](lesson-10-notes-v0.2.md)；[先前笔记 v0.1](lesson-10-notes-v0.1.md)；[月破与三合来源核验](../references/lesson-10-source-cross-check.md)（月破强口径与 ASR 案例并列；日月三合主旨可确认，成局边界待核） |
 | 第十一课 | 暗动、日辰冲、验与不验 | [完整课堂理解稿 v0.2](lesson-11-notes-v0.2.md)；[先前笔记 v0.1](lesson-11-notes-v0.1.md)；[暗动与日破来源核验](../references/lesson-11-source-cross-check.md)（ASR 用神 / 世爻语境与课件旺静 / 休囚分类存在差异，适用范围待核） |
 | 第十二课 | 旺相休囚、动爻作用、合中带克与六冲六合 | [完整课堂理解稿 v0.2](lesson-12-notes-v0.2.md)；[先前笔记 v0.1](lesson-12-notes-v0.1.md)；[旺衰与合中带克来源核验](../references/lesson-12-source-cross-check.md)（休囚死分配不完整；申巳合水为课件特定说法，待案例确认） |
-| 第十三课 | 流年大运、世爻主轴与六亲分项 | [完整课堂理解稿 v0.2](lesson-13-notes-v0.2.md)；[先前笔记 v0.1](lesson-13-notes-v0.1.md)（并列来源为 Raw ASR 与用户课件 Markdown） |
+| 第十三课 | 流年大运、世爻主轴与六亲分项 | [完整课堂理解稿 v0.2](lesson-13-notes-v0.2.md)；[先前笔记 v0.1](lesson-13-notes-v0.1.md)；[世爻旬空、合作与房产来源核验](../references/lesson-13-source-cross-check.md)（课件世空倾向明确，ASR补充不清；合作方兄弟旬空仅作条件性例子） |
 | 第十四课 | 婚姻占问、世应世用与求子胎爻 | [完整课堂理解稿 v0.2](lesson-14-notes-v0.2.md)；[先前笔记 v0.1](lesson-14-notes-v0.1.md)（并列来源为 Raw ASR 与用户课件 Markdown；胎爻口径待核实） |
 | 第十五课 | 健康占问、世爻与相关用神 | [完整课堂理解稿 v0.2](lesson-15-notes-v0.2.md)；[先前笔记 v0.1](lesson-15-notes-v0.1.md)（只有 2026-12-02 粘贴 ASR；无独立课件；原音待校订） |
 | 第十六课 | 求官、求职、升迁与岗位问题 | [完整课堂理解稿 v0.2](lesson-16-notes-v0.2.md)；[先前笔记 v0.1](lesson-16-notes-v0.1.md)（并列来源含用户提供的求官知识点总结） |
