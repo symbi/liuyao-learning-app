@@ -21,7 +21,7 @@
 | 第十三课 | 流年年运、世爻主轴与六亲分项 | [lesson-13-notes-v0.1.md](lesson-13-notes-v0.1.md) |
 | 第十四课 | 婚姻占问、世应世用关系与求子胎爻 | [lesson-14-notes-v0.1.md](lesson-14-notes-v0.1.md) |
 | 第十五课 | 健康占问 | [lesson-15-notes-v0.1.md](lesson-15-notes-v0.1.md)（依据 2026-12-02 补充的四段 ASR 整理；原音待校订） |
-| 第十六课 | 求官、求职、升迁与岗位问题 | [lesson-16-notes-v0.1.md](lesson-16-notes-v0.1.md) |
+| 第十六课 | 求官、求职、升迁与岗位问题 | [完整课堂理解稿 v0.2](lesson-16-notes-v0.2.md)；[先前笔记 v0.1](lesson-16-notes-v0.1.md)（并列来源含用户提供的求官知识点总结） |
 | 第十七课 | 求财、项目收益、资金链与三合判断 | [完整课堂理解稿 v0.2](lesson-17-notes-v0.2.md)；[先前笔记 v0.1](lesson-17-notes-v0.1.md) |
 | 第十八课 | 求学、考试、求名、择校与选专业 | [完整课堂理解稿 v0.2](lesson-18-notes-v0.2.md)；[先前笔记 v0.1](lesson-18-notes-v0.1.md)（主题及课次顺序已由用户确认；本课目前仅有 ASR，无独立课件） |
 | 第十九课 | 综合案例分析（工作调动、求财项目、创业合伙、健康、投资、婚姻等） | [lesson-19-notes-v0.1.md](lesson-19-notes-v0.1.md)；[工作调动案例 001](../../materials/class-cases/lesson-19/case-001-analysis.md)；[店铺案例 002](../../materials/class-cases/lesson-19/case-002-analysis.md)；[女性婚姻案例 003](../../materials/class-cases/lesson-19/case-003-analysis.md) |
