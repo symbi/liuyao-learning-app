@@ -21,7 +21,7 @@
 | 第十二课 | 旺相休囚、动爻作用、合中带克与六冲六合 | [完整课堂理解稿 v0.2](lesson-12-notes-v0.2.md)；[先前笔记 v0.1](lesson-12-notes-v0.1.md)；[旺衰与合中带克来源核验](../references/lesson-12-source-cross-check.md)（休囚死分配不完整；申巳合水为课件特定说法，待案例确认） |
 | 第十三课 | 流年大运、世爻主轴与六亲分项 | [完整课堂理解稿 v0.2](lesson-13-notes-v0.2.md)；[先前笔记 v0.1](lesson-13-notes-v0.1.md)；[世爻旬空、合作与房产来源核验](../references/lesson-13-source-cross-check.md)（课件世空倾向明确，ASR补充不清；合作方兄弟旬空仅作条件性例子） |
 | 第十四课 | 婚姻占问、世应世用与求子胎爻 | [完整课堂理解稿 v0.2](lesson-14-notes-v0.2.md)；[先前笔记 v0.1](lesson-14-notes-v0.1.md)；[婚姻取用、世应世用与胎爻来源核验](../references/lesson-14-source-cross-check.md)（代占关系链需确认；课件胎爻取子孙与古籍胎爻 / 子孙分层存在差异） |
-| 第十五课 | 健康占问、世爻与相关用神 | [完整课堂理解稿 v0.2](lesson-15-notes-v0.2.md)；[先前笔记 v0.1](lesson-15-notes-v0.1.md)（只有 2026-12-02 粘贴 ASR；无独立课件；原音待校订） |
+| 第十五课 | 健康占问、世爻与相关用神 | [完整课堂理解稿 v0.2](lesson-15-notes-v0.2.md)；[先前笔记 v0.1](lesson-15-notes-v0.1.md)；[健康问事中用神、世爻与主体来源核验](../references/lesson-15-source-cross-check.md)（只有用户粘贴 ASR；无独立课件 / 原音；用神 / 世爻层级和自问 / 代问边界仍待确认） |
 | 第十六课 | 求官、求职、升迁与岗位问题 | [完整课堂理解稿 v0.2](lesson-16-notes-v0.2.md)；[先前笔记 v0.1](lesson-16-notes-v0.1.md)（并列来源含用户提供的求官知识点总结） |
 | 第十七课 | 求财、项目收益、资金链与三合判断 | [完整课堂理解稿 v0.2](lesson-17-notes-v0.2.md)；[先前笔记 v0.1](lesson-17-notes-v0.1.md) |
 | 第十八课 | 求学、考试、求名、择校与选专业 | [完整课堂理解稿 v0.2](lesson-18-notes-v0.2.md)；[先前笔记 v0.1](lesson-18-notes-v0.1.md)（主题及课次顺序已由用户确认；本课目前仅有 ASR，无独立课件） |
