@@ -10,7 +10,7 @@
 | 第一课（课次待确认） | 起卦与纳甲装地支（LY001 候选） | [LY001 完整候选理解稿 v0.2](ly001-notes-v0.2.md)；[来源盘点](lesson-01-source-audit.md)（Library 有高匹配度 ASR 候选，但未归档 Raw；无原音 / 画面；正式课次未确认） |
 | 第二课 | 六亲与六神 | [完整课堂理解稿 v0.2](lesson-02-notes-v0.2.md)；[先前笔记 v0.1](lesson-02-notes-v0.1.md)（依据已归档课件聊天记录；用户提到的 PDF 转换稿待定位对读） |
 | 第三课 | 摇卦与列卦1 | [完整课堂理解稿 v0.2](lesson-03-notes-v0.2.md)；[先前笔记 v0.1](lesson-03-notes-v0.1.md)（Raw 为用户 Markdown 课件；另有 Library 匹配 ASR，尚未归入 Raw） |
-| 第四课 | 摇卦与列卦2 | [完整课堂理解稿 v0.2](lesson-04-notes-v0.2.md)；[先前笔记 v0.1](lesson-04-notes-v0.1.md)（兑卦顺序、己卯旬空例题、世应算法保留待核实） |
+| 第四课 | 摇卦与列卦2 | [完整课堂理解稿 v0.2](lesson-04-notes-v0.2.md)；[先前笔记 v0.1](lesson-04-notes-v0.1.md)；[外部交叉核验记录](../references/lesson-04-external-cross-check.md)（兑卦传统表、己卯旬空结果和世应位置已核验；第四课原始课件 / 老师原意仍保留来源差异） |
 | 第五课 | 诸爻持世、六亲持世与案例解读 | [完整课堂理解稿 v0.2](lesson-05-notes-v0.2.md)；[先前笔记 v0.1](lesson-05-notes-v0.1.md)（并列来源为 Raw ASR 与用户课件 Markdown） |
 | 第六课 | 诸爻发动（一爻独发）、伏神与动爻事应 | [完整课堂理解稿 v0.2](lesson-06-notes-v0.2.md)；[先前笔记 v0.1](lesson-06-notes-v0.1.md)（另含用户后续补充八宫纳甲表；兑宫序列与第四课课件有差异） |
 | 第七课 | 六亲变化、化进化退、流年大运与日月之神 | [完整课堂理解稿 v0.2](lesson-07-notes-v0.2.md)；[先前笔记 v0.1](lesson-07-notes-v0.1.md)（并列来源为 Raw ASR 与用户课件 Markdown） |
