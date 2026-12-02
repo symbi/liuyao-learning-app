@@ -15,7 +15,7 @@
 | 第七课 | 六亲变化、化进化退、流年大运与日月之神 | [完整课堂理解稿 v0.2](lesson-07-notes-v0.2.md)；[先前笔记 v0.1](lesson-07-notes-v0.1.md)（并列来源为 Raw ASR 与用户课件 Markdown） |
 | 第八课 | 六神象义与断卦辅助方法 | [完整课堂理解稿 v0.2](lesson-08-notes-v0.2.md)；[先前笔记 v0.1](lesson-08-notes-v0.1.md)（Raw 为用户课件 MD；旧笔记所据对话粘贴 ASR 原文件待定位） |
 | 第九课 | 用神、原神、忌神与仇神 | [完整课堂理解稿 v0.2](lesson-09-notes-v0.2.md)；[先前笔记 v0.1](lesson-09-notes-v0.1.md)（并列来源为 Raw ASR 和用户课件 Markdown） |
-| 第十课 | 月建、日月作用、三合、伏神与月破 | [lesson-10-notes-v0.1.md](lesson-10-notes-v0.1.md) |
+| 第十课 | 月建、日月作用、三合、伏神与月破 | [完整课堂理解稿 v0.2](lesson-10-notes-v0.2.md)；[先前笔记 v0.1](lesson-10-notes-v0.1.md)（并列来源为 Raw ASR 与用户月破课件 Markdown；月破口径差异待核实） |
 | 第十一课 | 暗动、日破、验与不验及问卦规范 | [lesson-11-notes-v0.1.md](lesson-11-notes-v0.1.md) |
 | 第十二课 | 旺相休囚、动爻作用、合中带克与六冲六合 | [lesson-12-notes-v0.1.md](lesson-12-notes-v0.1.md) |
 | 第十三课 | 流年年运、世爻主轴与六亲分项 | [lesson-13-notes-v0.1.md](lesson-13-notes-v0.1.md) |
