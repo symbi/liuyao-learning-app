@@ -54,6 +54,18 @@
 6. **完成后更新自己的进度文件**：写明状态、分支、PR、提交、测试、阻塞点和下一步。只有已合并到 main 的内容才是所有窗口共同确认的项目状态。
 7. **规划 PR 状态**：PR #4 与 PR #6 的规划内容均已合并进入 main；当前没有规划类 Draft PR。未合并的 Draft PR 内容仍不自动成为 main 的共同状态。
 
+## 长期架构决策（2026-11-28 固化）
+
+Phase 1 及后续阶段的长期约束，任何窗口不得静默偏离；细则以 `docs/phase1-implementation-plan.md` §3、§5、§9 为准：
+
+1. **Cloud-first / No-local-dependency**：不依赖任何固定电脑；正式运行能力全部在云端，任何电脑只作浏览器终端；Cloud Shell 或个人电脑仅限临时人工运维，不得成为运行依赖。
+2. **Free-first / Cost-minimizing**：优先免费服务与免费额度；不建常驻 VM；Cloud Run Service 优先 minimum instances = 0；后台作业用按需 Cloud Run Jobs；可能产生费用的操作先报告费用风险，未经用户单独批准不启用收费服务、不调用付费模型；预算告警不等于硬性消费上限。
+3. **最终在线架构**：浏览器 → Cloudflare Pages → Pages Functions（BFF）→ Cloud Run FastAPI Service → AuraDB + AI model APIs；后台更新：GitHub 已批准文件 → Cloud Run Jobs → Chunking / Embedding / Import → AuraDB。API 与 Job 分离运行身份、最小权限。
+4. **Secret Manager 是正式凭据来源**：Neo4j 密码由 Secret Manager 管理，Cloud Run 运行时身份经授权读取；不要求用户把密码复制到任何电脑或 AI 环境；本地 `.env` 仅限隔离开发，不是正式架构。
+5. **Embedding 属于 M5**：M4a Chunker、M4b Importer、M4c-A 离线准备已完成；试点 dry-run 预期（7 documents、69 chunks、1 lesson、2 cases、2 records、2 record links、2 renders links、9 references）不代表真实数据已写入；真实 Schema 与试点导入尚未执行；Embedding、向量索引与检索尚未开始，模型、维度、数据政策、价格与索引方案在 M5 独立评估。
+6. **M4c-B 三个独立授权关口**：Schema init、首次真实导入、幂等复跑，各自单独授权，缺一不可提前。
+7. **Next action**：先完成 GCP 只读盘点，随后设计最小化、按需运行的 Cloud Run Job；不得把下一步误写成立即执行 Embedding。
+
 ## 新 HTML 窗口启动提示
 
 把下面文字发给新窗口，然后补充具体 HTML 问题或截图：
@@ -75,3 +87,4 @@
 - 2026-11-21：PR #3 以 Merge Commit 合并（`9505ce7`），M2-A/M2-B 完成；PR #4 同步到新 main 并成为当前唯一活跃 Draft PR；M2-C 等待 PR #4 合并与用户授权后再启动。
 - 2026-11-22：PR #4 已合并（merge commit `65fb501`），main 包含 Reference Source Catalog、Reference Package Schema 与双仓库架构；`symbi/liuyao-source-collector` 已创建且为 Private（独立窗口维护）。
 - 2026-11-22：开启 PR #6（docs-only）更新 M2-C 规划：按真实文件拆分 C1/C2/C3，确立课堂案例身份原则与 ClassCase/CastRecord 独立身份模型；M2-C 实现仍待用户明确授权。
+- 2026-11-28：固化长期架构决策（Cloud-first / No-local-dependency、Free-first、Secret Manager 为正式凭据来源、Embedding 定位于 M5、M4c-B 三个独立授权关口），写入本文件与实施计划 §3/§5/§9；下一步为 GCP 只读盘点与按需 Cloud Run Job 设计。

@@ -91,6 +91,29 @@ flowchart TB
 | Secret Manager | Google Cloud | 保存 Neo4j 凭据等秘密；Secret `neo4j-aura-credentials` 已创建，Version 4 已由临时 Cloud Run Job 实测读取并连接成功（2026-11-25）；只有 Cloud Run 运行时经文件挂载读取 |
 | GitHub Actions + OIDC/WIF | GitHub / Google Cloud | 部署认证；不保存长期 Service Account JSON Key；WIF 所需三个 API（STS、IAM Service Account Credentials、Cloud Resource Manager）已于 2026-11-25 启用并回读确认；WIF Pool/Provider 与部署身份尚未创建（云端资源创建暂停中） |
 
+### 长期运行原则（2026-11-28 固化）
+
+以下原则是长期架构决策，适用于 Phase 1 及其后续阶段；与本节既有部署表并列生效，具体里程碑不得静默偏离。
+
+**Cloud-first / No-local-dependency：**
+
+- 不依赖任何固定 Mac、公司电脑或个人电脑；所有正式运行能力必须部署在云端。
+- 任何电脑只作为浏览器终端使用。Cloud Shell 或个人电脑可以用于临时人工运维，但不得成为正式系统运行依赖。
+
+**Free-first / Cost-minimizing：**
+
+- 首要目标是尽量使用免费服务和免费额度：优先复用现有 Cloudflare、AuraDB Free 与 GCP 免费额度。
+- 不创建始终运行的 VM，不为无人使用的系统维持常驻计算实例；Cloud Run API Service 优先配置 minimum instances = 0。
+- 知识库导入、Embedding、索引重建等后台作业一律使用按需 Cloud Run Jobs，用完即止。
+- 不保证所有使用情形零费用：对可能产生费用的资源、API、模型、存储或网络操作，必须先向用户报告费用风险；未经用户单独批准，不得启用收费服务、购买资源或调用付费模型。
+- 后续部署设计必须考虑预算通知、调用限制与防止意外持续消费；预算告警只是通知，不等于硬性消费上限，不得把告警当作消费封顶。
+
+**最终在线架构（数据流）：**
+
+- 在线分析：浏览器 → Cloudflare Pages（HTML）→ Cloudflare Pages Functions（BFF）→ Google Cloud Run FastAPI Service → AuraDB Neo4j + AI model APIs。
+- 后台知识库更新：GitHub 已批准的知识文件 → Cloud Run Jobs → Chunking / Embedding / Import → AuraDB。
+- Cloud Run API Service 与 Cloud Run Jobs 必须使用分离的运行身份，按最小权限授权（身份分离细则见 M3 部署文档）。
+
 ### Neo4j 免费层注意事项
 
 截至 2026-11-19，Neo4j 官方额度文档列出的 AuraDB Free 限额为 200,000 nodes、400,000 relationships、1 GB storage；免费层没有 SLA，备份为 on-demand。官方价格页将 Vector Optimization 列为非 Free 功能，但这不等于没有基础 Vector Index。实际建库时必须运行连接、创建 Vector Index 和查询的 smoke test，确认当前 Free 实例支持情况，再开始批量导入。
@@ -178,6 +201,12 @@ Google Gemini API 官方当前说明：免费层内容可能用于改进 Google 
 
 - [Gemini API pricing / data use](https://ai.google.dev/gemini-api/docs/pricing)
 - [Gemini API terms](https://ai.google.dev/gemini-api/terms)
+
+**凭据的正式来源（2026-11-28 固化）：**
+
+- Neo4j 密码的正式来源是 Google Cloud Secret Manager；Cloud Run 运行时 Service Account 经授权读取指定 Secret，用户不需要、也不应该把密码复制到任何个人电脑或 AI 的运行环境。
+- Muse 不需要获得数据库密码明文；密码不得写入 GitHub、日志、PR、报告或聊天。
+- 本地 `.env` 只可作为隔离开发用途，不是正式运行架构。现有代码经 `LIUYAO_KB_CONFIG_DIR` + `m0.env` 机制读取配置，云端以 Secret Manager 挂载文件方式提供同一格式，本地与云端同构但地位不同：云端 Secret Manager 为准。
 
 ## 6. 推荐目录与模块边界
 
@@ -345,6 +374,13 @@ Importer 实现契约（M4b，2026-11-26 落地，`tools/liuyao-kb/src/liuyao_kb
 - [Gemini Embedding API](https://ai.google.dev/gemini-api/docs/embeddings)
 - [Google Gen AI Python SDK](https://github.com/googleapis/python-genai)
 - [Gemini API pricing / data use](https://ai.google.dev/gemini-api/docs/pricing)
+
+### Embedding 与 M5 的定位（2026-11-28 固化）
+
+- 前置状态：M4a 确定性 Chunker 已完成，M4b 增量 Importer 已完成，M4c-A 离线试点准备已完成并合并；试点 dry-run 预期为 7 documents、69 chunks、1 lesson、2 cases、2 records、2 record links、2 renders links、9 references——这是 dry-run 预期，**不代表任何真实 AuraDB 数据已写入**；当前真实 AuraDB Schema 与试点导入均尚未执行。
+- Embedding、向量索引与向量检索属于 M5，尚未开始。M5 之前不得把"下一步"表述为立即执行 Embedding：M4c-B 的三个授权关口（Schema init、首次真实导入、幂等复跑）与按需 Cloud Run Job 的设计在先。
+- 增量原则：知识库文本变更时只重新处理受影响的 Chunk；用户查询通常需要生成查询向量，除非命中缓存。
+- Embedding 模型、维度、数据使用政策、价格与向量索引方案在 M5 独立评估；不得为了免费而未经审查把教师资料交给数据使用政策不适当的模型。
 
 ## 10. CLI 与用户使用方式
 
